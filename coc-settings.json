@@ -1,0 +1,13 @@
+{
+  "suggest.noselect": true,
+  "suggest.labelMaxLength": 76,
+  "suggest.formatItems": ["abbr", "kind"],
+  "diagnostic.virtualText": true,
+  "semanticTokens.enable": true,
+  "explorer.icon.enableNerdfont": true,
+  "explorer.file.column.indent.indentLine": true,
+  "explorer.file.showHiddenFiles": true,
+  "explorer.filename.colored.enable": true,
+  "explorer.file.child.template": "[selection | 1] [indent][icon | 1] [filename omitCenter 1]",
+  "explorer.buffer.child.template": "[selection | 1] [relativePath omitCenter 3]"
+}

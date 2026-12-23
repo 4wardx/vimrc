@@ -1,0 +1,50 @@
+# Swap
+[._]*.s[a-v][a-z]
+# comment out the next line if you don't need vector files
+!*.svg
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+*.swp
+*.swo
+*.swn
+*.swm
+.*.sw?
+
+# Session
+Session.vim
+Sessionx.vim
+
+# Temporary and backup
+.netrwhist
+*~
+*.bak
+*.orig
+*.rej
+.viminfo
+_viminfo
+
+# Auto-generated tag files and help tags
+tags
+TAGS
+doc/tags
+
+# Persistent undo
+[._]*.un~
+*.un~
+undo/
+undodir/
+
+# Spell files
+*.spl
+*.sug
+.spell/
+
+# vim-plug
+plugged/
+autoload/plug.vim
+
+# OS files
+.DS_Store
+Thumbs.db
